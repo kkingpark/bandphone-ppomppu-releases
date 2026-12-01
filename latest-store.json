@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "edition": "store",
+    "version": "0.2.1",
+    "notes": "매장용 첫 배포",
+    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUpload-Setup-0.2.1.exe",
+    "sha256": "21a63c1ae93d3b86df2db66a784c9035da85385d3c66ca25cadffcd662a40551"
+  },
+  "signature": "JA+EgzcZEQluzFUBWZZIWjOh0SGjqXUa6PyX7OYyo9l9hLtGZY2ta/KQBYt87OnnQcmJl8j35VzBjQKAl3M8Ag=="
+}
