@@ -1,10 +1,10 @@
 {
   "payload": {
     "edition": "store",
-    "version": "0.3.0",
-    "notes": "글 고치기 창에서 원하는 줄에 사진 자리와 변수를 넣을 수 있습니다. 구입개통수령 게시판의 새 편집기를 지원합니다. 뽐뿌에 쓸 수 없는 제목 문자는 올리기 전에 알려 줍니다.",
-    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUpload-Setup-0.3.0.exe",
-    "sha256": "5f460c11e9b87429f4e4828fb681beb603b2c13b7088db109ca385c756d9134a"
+    "version": "0.3.1",
+    "notes": "휴대폰업체 등록 직후 뜨는 알림 때문에 구입개통수령 올리기가 멈추던 문제를 고쳤습니다. 구입개통수령 제목 말머리(현금완납, 제휴할인)를 '오늘의 작업'에서 고를 수 있습니다. 하루 횟수를 다 쓰면 뽐뿌 안내를 바로 보여 줍니다.",
+    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUpload-Setup-0.3.1.exe",
+    "sha256": "70a0027a51247fd26bb015a83c7feaa849c3c18b28689ac39a2e11d141c2bbc6"
   },
-  "signature": "Zf0tgOiyZ9WqyiYIFemTzXCdUmAkHSMN7TP5OqHN8+nDT3eeN/A+qecwntJXkQ1lzmSOOBNyS1fdER5nA/YWBw=="
+  "signature": "g/M/2MoMNIvTNxJgQouMGNivIDaQS370K1wjgCWzpqrBkPmXVv8kTwJEoMmfvnSzOmbeE5AJYPQkrfAxjBqVBg=="
 }
