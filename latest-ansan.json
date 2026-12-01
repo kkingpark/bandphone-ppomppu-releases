@@ -1,10 +1,10 @@
 {
   "payload": {
     "edition": "ansan",
-    "version": "0.2.0",
-    "notes": "안산점용 첫 배포",
-    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUploadAnsan-Setup-0.2.0.exe",
-    "sha256": "c50c932acfca0c1054bc754894df3fda89392669c949c002156ff4e7847b0392"
+    "version": "0.2.1",
+    "notes": "상담 링크가 비어 있으면 등록하지 않도록 수정",
+    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUploadAnsan-Setup-0.2.1.exe",
+    "sha256": "5b1c93cb346e18283f295a851871a93e0d1de84388a990dbda39805373de318f"
   },
-  "signature": "qENzxRt6NTmPkXeX5wXBUFBQi5lnxN/UKkMi4L2qMyJprXVXaLP+rp9kMw4BGPqO+KVT92mAsCe0UqwclPrSDA=="
+  "signature": "nk7aB8QZ37uyQ+9D4IvXAIpaYEC4AAn6Cg/9xu737bUBW4pS9CFND992Anysc0NDckM6BWuFwshWPp4Sl6hGBQ=="
 }
