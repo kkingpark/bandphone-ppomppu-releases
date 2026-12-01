@@ -1,10 +1,10 @@
 {
   "payload": {
     "edition": "store",
-    "version": "0.2.1",
-    "notes": "매장용 첫 배포",
-    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUpload-Setup-0.2.1.exe",
-    "sha256": "21a63c1ae93d3b86df2db66a784c9035da85385d3c66ca25cadffcd662a40551"
+    "version": "0.3.0",
+    "notes": "글 고치기 창에서 원하는 줄에 사진 자리와 변수를 넣을 수 있습니다. 구입개통수령 게시판의 새 편집기를 지원합니다. 뽐뿌에 쓸 수 없는 제목 문자는 올리기 전에 알려 줍니다.",
+    "url": "https://raw.githubusercontent.com/kkingpark/bandphone-ppomppu-releases/main/releases/PpomuUpload-Setup-0.3.0.exe",
+    "sha256": "5f460c11e9b87429f4e4828fb681beb603b2c13b7088db109ca385c756d9134a"
   },
-  "signature": "JA+EgzcZEQluzFUBWZZIWjOh0SGjqXUa6PyX7OYyo9l9hLtGZY2ta/KQBYt87OnnQcmJl8j35VzBjQKAl3M8Ag=="
+  "signature": "Zf0tgOiyZ9WqyiYIFemTzXCdUmAkHSMN7TP5OqHN8+nDT3eeN/A+qecwntJXkQ1lzmSOOBNyS1fdER5nA/YWBw=="
 }
